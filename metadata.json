@@ -1,0 +1,6 @@
+{
+  "name": "일기 놀이터 – 열네 빛깔 글쓰기",
+  "description": "7세부터 초등 6학년까지 14가지 일기 갈래와 글감으로 공책 글쓰기를 돕는 교육용 웹앱. 하루하루, 생각이 자라는 글쓰기.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
